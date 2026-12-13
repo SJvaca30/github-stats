@@ -134,31 +134,31 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #b07219; 
-  width: 33.132%;
+  width: 33.125%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 22.152%;
+  width: 22.147%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 13.551%;
+  width: 13.545%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 8.061%;
+  width: 8.058%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 4.341%;
+  width: 4.339%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
-  width: 4.122%;
+  width: 4.131%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
-  width: 4.060%;
+  width: 4.063%;
 " class="progress-item"></span><span style="
   background-color: #F05138; 
-  width: 3.167%;
+  width: 3.178%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
-  width: 2.400%;
+  width: 2.399%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
   width: 1.242%;
@@ -167,7 +167,7 @@ div.ellipsis {
   width: 0.853%;
 " class="progress-item"></span><span style="
   background-color: #6866fb; 
-  width: 0.696%;
+  width: 0.698%;
 " class="progress-item"></span><span style="
   background-color: #438eff; 
   width: 0.481%;
@@ -179,7 +179,7 @@ div.ellipsis {
   width: 0.289%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.249%;
+  width: 0.248%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
   width: 0.245%;
@@ -400,7 +400,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Kotlin</span>
-  <span class="percent">4.12%</span>
+  <span class="percent">4.13%</span>
 </li>
 <li style="animation-delay: 1050ms;">
   <svg 
@@ -432,7 +432,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Swift</span>
-  <span class="percent">3.17%</span>
+  <span class="percent">3.18%</span>
 </li>
 <li style="animation-delay: 1350ms;">
   <svg 
